@@ -12,6 +12,8 @@
 
 🔗 **Live demo:** [geniuscodeti.vercel.app](https://geniuscodeti.vercel.app)
 
+🎓 **School project** for the Systems Development technical course at Etec Prof. Carmine Biagio Tundisi (Atibaia/SP).
+
 ## ✅ Features
 
 - [x] Home, About Us and Contact sections
